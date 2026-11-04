@@ -8,7 +8,7 @@ public class Main {
               System.out.println("Reciever"+t1.getreceiver());
                System.out.println("Amount:"+t1.getamount());
                System.out.println("Status:"+t1.getstatus());
-               t1.completeTransaction();
+               
                 System.out.println("updated Status:"+t1.getstatus());
 
 
