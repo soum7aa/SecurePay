@@ -1,0 +1,5 @@
+{
+    "java.project.referencedLibraries": [  //tells vscode which external libraries to include
+        "lib/**/*.jar"  // tells vscode to find jar files imside lib folder
+    ]
+}
